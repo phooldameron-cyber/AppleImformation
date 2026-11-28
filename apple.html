@@ -92,7 +92,7 @@
 <body class="bg-white text-apple-dark selection:bg-apple-blue selection:text-white">
 
     <!-- =====================================================================
-         1. BARRA DE NAVEGACIÓN FIJA TRANSLÚCIDA + CONTADOR DE BOLSA
+1. BARRA DE NAVEGACIÓN FIJA TRANSLÚCIDA + CONTADOR DE BOLSA
     ====================================================================== -->
     <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-200/60 transition-all duration-300" id="navbar">
         <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-12 flex items-center justify-between text-xs font-normal tracking-tight text-apple-dark/90">
@@ -165,7 +165,7 @@
 
     <main>
         <!-- =====================================================================
-             2. SECCIÓN HERO PRINCIPAL CLARA (#fbfbfd) — iPhone 16 Pro + SELECTOR DE TITANIO
+2. SECCIÓN HERO PRINCIPAL CLARA (#fbfbfd) — iPhone 16 Pro + SELECTOR DE TITANIO
         ====================================================================== -->
         <section id="iphone-hero" class="relative bg-apple-surface text-apple-dark pt-14 sm:pt-20 pb-20 overflow-hidden border-b border-gray-200/70">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center z-10 relative reveal">
@@ -224,7 +224,7 @@
         </section>
 
         <!-- =====================================================================
-             3. SECCIÓN HERO OSCURA (#000000) — MacBook Pro con Chip M4 Max
+3. SECCIÓN HERO OSCURA (#000000) — MacBook Pro con Chip M4 Max
         ====================================================================== -->
         <section id="macbook" class="relative bg-black text-white py-20 sm:py-28 overflow-hidden">
             <!-- Resplandor ambiental -->
@@ -246,7 +246,7 @@
                         <button onclick="openConfigurator('macbookpro')" class="bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm sm:text-base px-7 py-3 rounded-full transition-all transform hover:scale-[1.02]">
                             Configurar MacBook Pro
                         </button>
-                        <button onclick="addToBag({ id: 'mbp-m4-base', name: 'MacBook Pro 14" M4', color: 'Negro Espacial', storage: '512 GB SSD', price: 1599, img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80' })" class="border border-apple-blue text-apple-blue hover:bg-apple-blue hover:text-white font-medium text-sm sm:text-base px-7 py-3 rounded-full transition-all">
+                        <button onclick="addToBag({ id: 'mbp-m4-base', name: 'MacBook Pro 14&quot; M4', color: 'Negro Espacial', storage: '512 GB SSD', price: 1599, img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80' })" class="border border-apple-blue text-apple-blue hover:bg-apple-blue hover:text-white font-medium text-sm sm:text-base px-7 py-3 rounded-full transition-all">
                             Comprar desde $1,599
                         </button>
                     </div>
@@ -304,7 +304,7 @@
         </section>
 
         <!-- =====================================================================
-             4. CUADRÍCULA BENTO DE 2 COLUMNAS (iPad Pro, Watch, AirPods, Vision Pro)
+4. CUADRÍCULA BENTO DE 2 COLUMNAS (iPad Pro, Watch, AirPods, Vision Pro)
         ====================================================================== -->
         <section id="bento-grid" class="bg-white py-10 sm:py-14 px-3 sm:px-6">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
@@ -318,7 +318,7 @@
                             <button onclick="openConfigurator('ipadpro')" class="bg-apple-blue hover:bg-apple-blueHover text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full transition-colors">
                                 Más información
                             </button>
-                            <button onclick="addToBag({ id: 'ipad-pro-m4', name: 'iPad Pro 11" M4', color: 'Negro Espacial', storage: '256 GB', price: 999, img: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80' })" class="border border-apple-blue text-apple-blue hover:bg-apple-blue hover:text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full transition-colors">
+                            <button onclick="addToBag({ id: 'ipad-pro-m4', name: 'iPad Pro 11&quot; M4', color: 'Negro Espacial', storage: '256 GB', price: 999, img: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80' })" class="border border-apple-blue text-apple-blue hover:bg-apple-blue hover:text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full transition-colors">
                                 Comprar ($999)
                             </button>
                         </div>
@@ -412,7 +412,7 @@
         </section>
 
         <!-- =====================================================================
-             5. NUEVA SECCIÓN INTERACTIVA: COMPARATIVA DE MODELOS DE IPHONE
+5. SECCIÓN INTERACTIVA: COMPARATIVA DE MODELOS DE IPHONE
         ====================================================================== -->
         <section id="comparativa" class="bg-apple-surface py-20 sm:py-28 px-4 sm:px-6 border-t border-gray-200/70">
             <div class="max-w-5xl mx-auto">
@@ -425,7 +425,7 @@
                     </p>
                 </div>
 
-                <!-- Pestañas rápidas para móvil / selección destacada -->
+                <!-- Pestañas rápidas para selección destacada -->
                 <div class="flex justify-center mb-10 reveal">
                     <div class="inline-flex bg-gray-200/70 p-1 rounded-full">
                         <button onclick="highlightCompareColumn(0)" id="tab-comp-0" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white text-apple-dark shadow-sm transition-all">iPhone 16 Pro Max</button>
@@ -434,251 +434,122 @@
                     </div>
                 </div>
 
-                <!-- Grid Comparativo Interactivo -->
+                <!-- Grid Comparativo Interactivo (Completado) -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal" id="compare-grid">
-                    
-                    <!-- Columna 1 -->
-                    <div class="bg-white rounded-3xl p-7 border-2 border-apple-blue shadow-md transition-all flex flex-col justify-between" data-col="0">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <select onchange="updateCompareSlot(0, this.value)" aria-label="Seleccionar modelo columna 1" class="text-lg font-bold text-apple-dark bg-transparent border-b border-gray-300 pb-1 focus:outline-none focus:border-apple-blue w-full cursor-pointer">
-                                    <option value="16promax" selected>iPhone 16 Pro Max</option>
-                                    <option value="16pro">iPhone 16 Pro</option>
-                                    <option value="16">iPhone 16</option>
-                                </select>
-                            </div>
-                            <div id="comp-slot-0" class="space-y-5 mt-6"></div>
-                        </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <button onclick="addCompareSlotToBag(0)" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm py-2.5 rounded-full transition-colors">
-                                Añadir a la bolsa
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Columna 2 -->
-                    <div class="bg-white rounded-3xl p-7 border border-gray-200/90 shadow-sm transition-all flex flex-col justify-between" data-col="1">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <select onchange="updateCompareSlot(1, this.value)" aria-label="Seleccionar modelo columna 2" class="text-lg font-bold text-apple-dark bg-transparent border-b border-gray-300 pb-1 focus:outline-none focus:border-apple-blue w-full cursor-pointer">
-                                    <option value="16promax">iPhone 16 Pro Max</option>
-                                    <option value="16pro" selected>iPhone 16 Pro</option>
-                                    <option value="16">iPhone 16</option>
-                                </select>
-                            </div>
-                            <div id="comp-slot-1" class="space-y-5 mt-6"></div>
-                        </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <button onclick="addCompareSlotToBag(1)" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm py-2.5 rounded-full transition-colors">
-                                Añadir a la bolsa
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Columna 3 -->
-                    <div class="bg-white rounded-3xl p-7 border border-gray-200/90 shadow-sm transition-all flex flex-col justify-between" data-col="2">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <select onchange="updateCompareSlot(2, this.value)" aria-label="Seleccionar modelo columna 3" class="text-lg font-bold text-apple-dark bg-transparent border-b border-gray-300 pb-1 focus:outline-none focus:border-apple-blue w-full cursor-pointer">
-                                    <option value="16promax">iPhone 16 Pro Max</option>
-                                    <option value="16pro">iPhone 16 Pro</option>
-                                    <option value="16" selected>iPhone 16</option>
-                                </select>
-                            </div>
-                            <div id="comp-slot-2" class="space-y-5 mt-6"></div>
-                        </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <button onclick="addCompareSlotToBag(2)" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm py-2.5 rounded-full transition-colors">
-                                Añadir a la bolsa
-                            </button>
-                        </div>
-                    </div>
-
+                    <!-- Las 3 columnas se renderizan/actualizan dinámicamente desde JS -->
                 </div>
             </div>
         </section>
 
         <!-- =====================================================================
-             6. NUEVA SECCIÓN: ECOSISTEMA Y SERVICIOS APPLE
+6. NUEVA SECCIÓN: SERVICIOS APPLE Y APPLE INTELLIGENCE (#servicios)
         ====================================================================== -->
-        <section id="servicios" class="bg-black text-white py-20 sm:py-28 px-4 sm:px-6">
+        <section id="servicios" class="bg-white py-20 sm:py-28 px-4 sm:px-6 border-t border-gray-200/70">
             <div class="max-w-6xl mx-auto">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal">
-                    <div>
-                        <span class="text-xs font-semibold uppercase tracking-widest text-apple-gray block mb-2">Entretenimiento y Nube</span>
-                        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">
-                            Servicios diseñados para tus dispositivos.
-                        </h2>
-                    </div>
-                    <button onclick="addToBag({ id: 'apple-one', name: 'Suscripción Apple One (Mensual)', color: 'Plan Individual', storage: 'TV+, Music, Arcade, 50GB', price: 19.95, img: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=600&q=80' })" class="self-start md:self-auto bg-white text-black hover:bg-gray-200 font-medium text-xs sm:text-sm px-6 py-3 rounded-full transition-colors">
-                        Probar Apple One ($19.95/mes)
-                    </button>
-                </div>
-
-                <!-- Tarjetas Horizontales Estilizadas de Servicios -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
-                    
-                    <!-- Servicio 1: Apple TV+ -->
-                    <div class="group relative rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 flex flex-col sm:flex-row items-stretch">
-                        <div class="sm:w-2/5 h-52 sm:h-auto overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80" alt="Apple TV+ Cine Original" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/600x600/18181b/ffffff?text=Apple+TV+'">
-                        </div>
-                        <div class="p-6 sm:p-7 sm:w-3/5 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold tracking-wider uppercase text-white/70">Apple TV+</span>
-                                <h3 class="text-xl sm:text-2xl font-bold mt-1 mb-2">Producciones Apple Originals en 4K HDR.</h3>
-                                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-                                    Series galardonadas, dramas épicos y cine documental sin anuncios, con sonido espacial Dolby Atmos.
-                                </p>
-                            </div>
-                            <div class="mt-6 flex items-center justify-between">
-                                <span class="text-xs text-gray-300 font-medium">$9.99 / mes</span>
-                                <button onclick="addToBag({ id: 'apple-tv-plus', name: 'Apple TV+ Suscripción', color: 'Streaming 4K', storage: 'Familiar hasta 6 personas', price: 9.99, img: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80' })" class="text-xs font-semibold bg-white/15 hover:bg-white hover:text-black px-4 py-2 rounded-full transition-colors">
-                                    Suscribirse
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Servicio 2: Apple Music -->
-                    <div class="group relative rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 flex flex-col sm:flex-row items-stretch">
-                        <div class="sm:w-2/5 h-52 sm:h-auto overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Apple Music Audio Espacial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/600x600/18181b/ffffff?text=Apple+Music'">
-                        </div>
-                        <div class="p-6 sm:p-7 sm:w-3/5 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold tracking-wider uppercase text-rose-400">Apple Music</span>
-                                <h3 class="text-xl sm:text-2xl font-bold mt-1 mb-2">Más de 100 millones de canciones sin pérdida.</h3>
-                                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-                                    Audio Espacial con Dolby Atmos, letras sincronizadas en tiempo real y modo Apple Music Sing.
-                                </p>
-                            </div>
-                            <div class="mt-6 flex items-center justify-between">
-                                <span class="text-xs text-gray-300 font-medium">$10.99 / mes</span>
-                                <button onclick="addToBag({ id: 'apple-music', name: 'Apple Music Individual', color: 'Lossless Audio', storage: '100M+ Canciones', price: 10.99, img: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80' })" class="text-xs font-semibold bg-white/15 hover:bg-white hover:text-black px-4 py-2 rounded-full transition-colors">
-                                    Suscribirse
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Servicio 3: iCloud+ -->
-                    <div class="group relative rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 flex flex-col sm:flex-row items-stretch">
-                        <div class="sm:w-2/5 h-52 sm:h-auto overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="iCloud+ Privacidad en la Nube" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/600x600/18181b/ffffff?text=iCloud+'">
-                        </div>
-                        <div class="p-6 sm:p-7 sm:w-3/5 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold tracking-wider uppercase text-sky-400">iCloud+</span>
-                                <h3 class="text-xl sm:text-2xl font-bold mt-1 mb-2">Tus fotos y archivos siempre seguros y sincronizados.</h3>
-                                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-                                    Incluye Retransmisión Privada, Ocultar mi Correo y almacenamiento ampliado hasta 12 TB.
-                                </p>
-                            </div>
-                            <div class="mt-6 flex items-center justify-between">
-                                <span class="text-xs text-gray-300 font-medium">$9.99 / mes (2 TB)</span>
-                                <button onclick="addToBag({ id: 'icloud-plus-2tb', name: 'iCloud+ Plan 2 TB', color: 'Nube Encriptada', storage: '2 TB Compartible', price: 9.99, img: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80' })" class="text-xs font-semibold bg-white/15 hover:bg-white hover:text-black px-4 py-2 rounded-full transition-colors">
-                                    Ampliar
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Servicio 4: Apple Arcade -->
-                    <div class="group relative rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 flex flex-col sm:flex-row items-stretch">
-                        <div class="sm:w-2/5 h-52 sm:h-auto overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Apple Arcade Juegos sin anuncios" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/600x600/18181b/ffffff?text=Apple+Arcade'">
-                        </div>
-                        <div class="p-6 sm:p-7 sm:w-3/5 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold tracking-wider uppercase text-amber-400">Apple Arcade</span>
-                                <h3 class="text-xl sm:text-2xl font-bold mt-1 mb-2">Más de 200 juegos increíbles. Cero anuncios.</h3>
-                                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-                                    Juega sin conexión y sin compras dentro de la app en iPhone, iPad, Mac y Apple TV.
-                                </p>
-                            </div>
-                            <div class="mt-6 flex items-center justify-between">
-                                <span class="text-xs text-gray-300 font-medium">$6.99 / mes</span>
-                                <button onclick="addToBag({ id: 'apple-arcade', name: 'Apple Arcade Suscripción', color: 'Acceso Total', storage: '200+ Títulos', price: 6.99, img: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80' })" class="text-xs font-semibold bg-white/15 hover:bg-white hover:text-black px-4 py-2 rounded-full transition-colors">
-                                    Jugar ahora
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- =====================================================================
-             7. PILARES DE VALORES APPLE (ECOSISTEMA, PRIVACIDAD, CARBON NEUTRAL)
-        ====================================================================== -->
-        <section id="ecosistema" class="bg-apple-light py-20 sm:py-28 px-4 sm:px-6">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                    <span class="inline-block text-xs font-semibold tracking-widest uppercase text-apple-blue mb-2">Servicios & IA</span>
                     <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-apple-dark mb-4">
-                        Nuestros valores definen lo que creamos.
+                        Más capacidades en cada experiencia.
                     </h2>
-                    <p class="text-lg text-apple-gray">
-                        Hardware, software y servicios diseñados para trabajar juntos en perfecta armonía, respetando tu privacidad y cuidando el planeta.
+                    <p class="text-base sm:text-lg text-apple-gray">
+                        Inteligencia personal integrada, entretenimiento sin anuncios y respaldo experto cuando lo necesites.
                     </p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Pilar 1 -->
-                    <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 flex flex-col justify-between reveal">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                    <!-- Servicio 1: Apple Intelligence -->
+                    <div class="bg-apple-light rounded-3xl p-8 flex flex-col justify-between border border-gray-200/60">
                         <div>
-                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-apple-blue flex items-center justify-center mb-6">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-2xl font-bold text-apple-dark mb-3">Continuidad sin límites</h3>
-                            <p class="text-apple-gray leading-relaxed text-sm sm:text-base">
-                                Copia una imagen en tu iPhone y pégala al instante en tu Mac. Responde llamadas desde tu iPad o desbloquea tu ordenador automáticamente con tu Apple Watch.
+                            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-white text-apple-dark border border-gray-200 mb-5">
+                                Inteligencia Personal
+                            </span>
+                            <h3 class="text-2xl font-bold text-apple-dark mb-3">Apple Intelligence</h3>
+                            <p class="text-sm text-apple-gray leading-relaxed mb-6">
+                                Herramientas de escritura, resúmenes instantáneos, búsqueda natural en fotos y un Siri más contextual con cómputo privado en la nube.
                             </p>
                         </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-apple-blue">iCloud • AirDrop • Handoff</span>
+                        <div class="pt-4 border-t border-gray-200/80 flex items-center justify-between text-xs font-medium">
+                            <span class="text-apple-dark">Incluido en modelos compatibles</span>
+                            <a href="#iphone-hero" class="text-apple-blue hover:underline">Explorar &rsaquo;</a>
                         </div>
                     </div>
 
-                    <!-- Pilar 2 -->
-                    <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 flex flex-col justify-between reveal">
+                    <!-- Servicio 2: Apple One & Entretenimiento -->
+                    <div class="bg-apple-light rounded-3xl p-8 flex flex-col justify-between border border-gray-200/60">
                         <div>
-                            <div class="w-12 h-12 rounded-2xl bg-gray-100 text-apple-dark flex items-center justify-center mb-6">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-2xl font-bold text-apple-dark mb-3">Privacidad. Eso es iPhone.</h3>
-                            <p class="text-apple-gray leading-relaxed text-sm sm:text-base">
-                                Con procesamiento en el dispositivo, Face ID encriptado y Private Cloud Compute, tus datos personales nunca se comparten con terceros ni se almacenan sin tu permiso.
+                            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-white text-apple-dark border border-gray-200 mb-5">
+                                Suscripciones
+                            </span>
+                            <h3 class="text-2xl font-bold text-apple-dark mb-3">Apple One</h3>
+                            <p class="text-sm text-apple-gray leading-relaxed mb-6">
+                                Reúne iCloud+, Apple Music, Apple TV+ y Apple Arcade en un solo plan mensual para compartir hasta con cinco integrantes de tu familia.
                             </p>
                         </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-apple-dark">Encriptación de extremo a extremo</span>
+                        <div class="pt-4 border-t border-gray-200/80 flex items-center justify-between text-xs font-medium">
+                            <span class="text-apple-dark">Desde $19.95/mes</span>
+                            <button onclick="addToBag({ id: 'apple-one-ind', name: 'Apple One (Plan Mensual)', color: 'Digital', storage: 'iCloud+ 50 GB', price: 20, img: 'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=600&q=80' })" class="text-apple-blue hover:underline">
+                                Añadir plan &rsaquo;
+                            </button>
                         </div>
                     </div>
 
-                    <!-- Pilar 3 -->
-                    <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 flex flex-col justify-between reveal">
+                    <!-- Servicio 3: AppleCare+ -->
+                    <div class="bg-apple-light rounded-3xl p-8 flex flex-col justify-between border border-gray-200/60">
                         <div>
-                            <div class="w-12 h-12 rounded-2xl bg-green-50 text-apple-green flex items-center justify-center mb-6">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-2xl font-bold text-apple-dark mb-3">
-                                <span class="text-gradient-green">Carbon Neutral</span> 2030
-                            </h3>
-                            <p class="text-apple-gray leading-relaxed text-sm sm:text-base">
-                                Trabajamos para que cada producto Apple tenga un impacto climático neto cero mediante aluminio y tierras raras 100% recicladas y energía limpia en toda la cadena.
+                            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-white text-apple-dark border border-gray-200 mb-5">
+                                Protección
+                            </span>
+                            <h3 class="text-2xl font-bold text-apple-dark mb-3">AppleCare+</h3>
+                            <p class="text-sm text-apple-gray leading-relaxed mb-6">
+                                Cobertura de reparación ilimitada ante daños accidentales, asistencia técnica prioritaria 24/7 y reemplazo de batería al 80% de capacidad.
                             </p>
                         </div>
-                        <div class="mt-8 pt-6 border-t border-gray-100">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-green-600">100% Energía Renovable</span>
+                        <div class="pt-4 border-t border-gray-200/80 flex items-center justify-between text-xs font-medium">
+                            <span class="text-apple-dark">Soporte global certificado</span>
+                            <a href="#comparativa" class="text-apple-blue hover:underline">Ver equipos &rsaquo;</a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+7. NUEVA SECCIÓN: ECOSISTEMA, PRIVACIDAD Y VALORES (#ecosistema)
+        ====================================================================== -->
+        <section id="ecosistema" class="bg-apple-surface py-20 sm:py-28 px-4 sm:px-6 border-t border-gray-200/70">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                    <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-apple-dark mb-4">
+                        Diseñado con propósito.
+                    </h2>
+                    <p class="text-base sm:text-lg text-gradient-green font-medium">
+                        Un ecosistema conectado, privacidad por diseño y compromiso ambiental.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                    <div class="bg-white rounded-3xl p-8 border border-gray-200/80 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-apple-gray mb-2">Continuidad</p>
+                        <h3 class="text-xl font-bold text-apple-dark mb-3">Todo funciona en armonía</h3>
+                        <p class="text-sm text-apple-gray leading-relaxed">
+                            Usa el iPad como segunda pantalla de tu Mac, copia y pega entre dispositivos con Portapapeles Universal y desbloquea tu Mac con tu Apple Watch.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-8 border border-gray-200/80 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-apple-gray mb-2">Privacidad</p>
+                        <h3 class="text-xl font-bold text-apple-dark mb-3">Tus datos siguen siendo tuyos</h3>
+                        <p class="text-sm text-apple-gray leading-relaxed">
+                            Procesamiento local siempre que es posible y cifrado de extremo a extremo para que terceros —incluida Apple— no accedan a tu información personal.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-8 border border-gray-200/80 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-2">Medio Ambiente</p>
+                        <h3 class="text-xl font-bold text-apple-dark mb-3">Materiales reciclados</h3>
+                        <p class="text-sm text-apple-gray leading-relaxed">
+                            Carcasas con aluminio y titanio 100% reciclados, cobalto reciclado en baterías y empaques libres de plástico en nuestras líneas principales.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -686,728 +557,529 @@
     </main>
 
     <!-- =====================================================================
-         8. FOOTER COMPLETO ESTILO APPLE
+8. PIE DE PÁGINA (#footer)
     ====================================================================== -->
-    <footer id="soporte" class="bg-apple-light text-apple-gray border-t border-gray-200/80 text-xs">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
-            
-            <div class="space-y-3 pb-8 border-b border-gray-300/70 leading-relaxed">
-                <p>1. Los valores de intercambio varían según el estado, el año y la configuración del dispositivo que entregues. Debes tener al menos 18 años para cumplir con los requisitos de crédito o tarjeta de regalo.</p>
-                <p>2. Apple Intelligence está disponible en modelos de iPhone 16, iPhone 15 Pro, iPhone 15 Pro Max y iPad y Mac con chip M1 o posterior, con Siri y el idioma del dispositivo configurados en un idioma compatible.</p>
-                <p>3. Todos los precios mostrados en esta página informativa están expresados en dólares estadounidenses (USD) antes de impuestos aplicables.</p>
-            </div>
+    <footer class="bg-apple-light border-t border-gray-200/80 py-12 px-4 sm:px-6 text-xs text-apple-gray">
+        <div class="max-w-6xl mx-auto">
+            <p class="pb-6 border-b border-gray-300/70 leading-relaxed">
+                Los valores de intercambio varían según el estado, año y configuración del dispositivo elegible. Se aplican términos de Apple Trade In. Las funciones de Apple Intelligence se encuentran en despliegue progresivo por idioma y región.
+            </p>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 py-8 border-b border-gray-300/70">
                 <div>
-                    <h4 class="font-semibold text-apple-dark mb-3">Descubrir y Comprar</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="#macbook" class="hover:underline">Mac</a></li>
-                        <li><a href="#bento-grid" class="hover:underline">iPad</a></li>
-                        <li><a href="#iphone-hero" class="hover:underline">iPhone</a></li>
-                        <li><a href="#bento-grid" class="hover:underline">Watch</a></li>
-                        <li><a href="#bento-grid" class="hover:underline">Vision</a></li>
-                        <li><a href="#bento-grid" class="hover:underline">AirPods</a></li>
+                    <h4 class="font-semibold text-apple-dark mb-3">Comprar y Explorar</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#iphone-hero" class="hover:underline">iPhone 16 Pro</a></li>
+                        <li><a href="#macbook" class="hover:underline">MacBook Pro</a></li>
+                        <li><a href="#bento-grid" class="hover:underline">iPad Pro</a></li>
+                        <li><a href="#bento-grid" class="hover:underline">Apple Watch Series 10</a></li>
+                        <li><a href="#bento-grid" class="hover:underline">AirPods Pro 2</a></li>
                     </ul>
                 </div>
-
+                <div>
+                    <h4 class="font-semibold text-apple-dark mb-3">Herramientas</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#comparativa" class="hover:underline">Comparar modelos</a></li>
+                        <li><button onclick="openConfigurator('iphone16pro')" class="hover:underline text-left">Configurador de producto</button></li>
+                        <li><button onclick="toggleBag()" class="hover:underline text-left">Ver bolsa de compras</button></li>
+                    </ul>
+                </div>
                 <div>
                     <h4 class="font-semibold text-apple-dark mb-3">Servicios</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="#servicios" class="hover:underline">Apple Music</a></li>
-                        <li><a href="#servicios" class="hover:underline">Apple TV+</a></li>
-                        <li><a href="#servicios" class="hover:underline">Apple Arcade</a></li>
-                        <li><a href="#servicios" class="hover:underline">iCloud+</a></li>
+                    <ul class="space-y-2">
+                        <li><a href="#servicios" class="hover:underline">Apple Intelligence</a></li>
                         <li><a href="#servicios" class="hover:underline">Apple One</a></li>
+                        <li><a href="#servicios" class="hover:underline">AppleCare+</a></li>
                     </ul>
                 </div>
-
                 <div>
                     <h4 class="font-semibold text-apple-dark mb-3">Valores de Apple</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="#ecosistema" class="hover:underline">Accesibilidad</a></li>
-                        <li><a href="#ecosistema" class="hover:underline">Educación</a></li>
-                        <li><a href="#ecosistema" class="hover:underline">Medio Ambiente</a></li>
+                    <ul class="space-y-2">
+                        <li><a href="#ecosistema" class="hover:underline">Continuidad</a></li>
                         <li><a href="#ecosistema" class="hover:underline">Privacidad</a></li>
-                        <li><a href="#ecosistema" class="hover:underline">Responsabilidad de Proveedores</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="font-semibold text-apple-dark mb-3">Acerca de Apple</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="#soporte" class="hover:underline">Newsroom</a></li>
-                        <li><a href="#soporte" class="hover:underline">Directivos de Apple</a></li>
-                        <li><a href="#soporte" class="hover:underline">Oportunidades Laborales</a></li>
-                        <li><a href="#soporte" class="hover:underline">Inversores</a></li>
-                        <li><a href="#soporte" class="hover:underline">Ética y Cumplimiento</a></li>
+                        <li><a href="#ecosistema" class="hover:underline">Medio ambiente</a></li>
                     </ul>
                 </div>
             </div>
 
-            <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <p>Copyright © 2026 Apple Inc. Todos los derechos reservados.</p>
-                <div class="flex flex-wrap gap-x-4 gap-y-2 text-apple-dark/80">
-                    <a href="#soporte" class="hover:underline">Política de privacidad</a>
-                    <span>|</span>
-                    <a href="#soporte" class="hover:underline">Uso de cookies</a>
-                    <span>|</span>
-                    <a href="#soporte" class="hover:underline">Condiciones de uso</a>
-                    <span>|</span>
-                    <a href="#soporte" class="hover:underline">Ventas y reembolsos</a>
-                    <span>|</span>
-                    <a href="#soporte" class="hover:underline">Mapa del sitio</a>
-                </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>Proyecto conceptual de interfaz — Apple style showcase.</p>
+                <p>Precios de referencia en USD.</p>
             </div>
         </div>
     </footer>
 
     <!-- =====================================================================
-         MODAL CONFIGURADOR AVANZADO DE PRODUCTO (COLOR + ALMACENAMIENTO)
+9. MODAL CONFIGURADOR DE PRODUCTO + BOLSA DE COMPRAS DESLIZABLE
     ====================================================================== -->
-    <div id="config-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-md transition-opacity duration-300" role="dialog" aria-modal="true">
-        <div id="config-card" class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl transform transition-all scale-95 opacity-0 max-h-[90vh] flex flex-col">
-            <!-- Cabecera Modal -->
-            <div class="px-6 py-4 border-b border-gray-200 flex items-center justify-between">
-                <div>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-apple-blue">Configurador Oficial</span>
-                    <h3 id="cfg-title" class="text-xl font-bold text-apple-dark">iPhone 16 Pro</h3>
-                </div>
-                <button onclick="closeConfigurator()" aria-label="Cerrar configurador" class="w-8 h-8 rounded-full bg-apple-light hover:bg-gray-200 text-apple-dark flex items-center justify-center transition-colors">
-                    ✕
-                </button>
-            </div>
+    <!-- Modal Configurador -->
+    <div id="config-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-gray-200 relative">
+            <button onclick="closeConfigurator()" aria-label="Cerrar configurador" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-apple-light hover:bg-gray-200 flex items-center justify-center text-apple-dark font-semibold">
+                &times;
+            </button>
 
-            <!-- Contenido Scrollable -->
-            <div class="p-6 overflow-y-auto space-y-6">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-                    <div class="rounded-2xl overflow-hidden bg-apple-light border border-gray-200/70 h-52">
-                        <img id="cfg-img" src="" alt="Vista previa" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                        <p id="cfg-desc" class="text-sm text-apple-gray leading-relaxed mb-4"></p>
-                        <ul id="cfg-highlights" class="space-y-1.5 text-xs text-apple-dark font-medium"></ul>
-                    </div>
-                </div>
+            <span id="cfg-tag" class="text-xs font-semibold uppercase tracking-wider text-apple-blue">Configurador</span>
+            <h3 id="cfg-title" class="text-2xl font-bold text-apple-dark mt-1 mb-4">Producto</h3>
 
-                <!-- Selector de Acabado / Color -->
+            <div class="space-y-5 mb-6">
                 <div>
-                    <label class="block text-xs font-semibold uppercase tracking-wider text-apple-gray mb-2.5">1. Elige tu acabado</label>
-                    <div id="cfg-colors" class="grid grid-cols-2 gap-2.5"></div>
+                    <label class="block text-xs font-semibold text-apple-gray uppercase tracking-wider mb-2">Acabado / Color</label>
+                    <div id="cfg-colors" class="flex flex-wrap gap-2"></div>
                 </div>
-
-                <!-- Selector de Capacidad / Versión -->
                 <div>
-                    <label class="block text-xs font-semibold uppercase tracking-wider text-apple-gray mb-2.5">2. Elige la capacidad o configuración</label>
-                    <div id="cfg-storages" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+                    <label class="block text-xs font-semibold text-apple-gray uppercase tracking-wider mb-2">Capacidad / Configuración</label>
+                    <div id="cfg-storages" class="grid grid-cols-2 gap-2.5"></div>
                 </div>
             </div>
 
-            <!-- Pie Modal con Precio Total y Botón Añadir -->
-            <div class="px-6 py-4 bg-apple-light border-t border-gray-200 flex items-center justify-between gap-4">
+            <div class="pt-4 border-t border-gray-200 flex items-center justify-between">
                 <div>
-                    <p class="text-xs text-apple-gray">Precio total estimado</p>
+                    <p class="text-xs text-apple-gray">Total estimado</p>
                     <p id="cfg-price" class="text-2xl font-bold text-apple-dark">$999</p>
                 </div>
-                <button onclick="confirmConfiguredProduct()" class="bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm px-7 py-3 rounded-full transition-all shadow-sm">
-                    Añadir a la bolsa
+                <button id="cfg-add-btn" class="bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm px-6 py-3 rounded-full transition-colors">
+                    Agregar a la bolsa
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Drawer Bolsa de Compras -->
+    <div id="bag-drawer" class="fixed inset-0 z-50 hidden justify-end bg-black/40 backdrop-blur-xs">
+        <div class="bg-white w-full max-w-md h-full flex flex-col justify-between p-6 shadow-2xl">
+            <div class="flex items-center justify-between pb-4 border-b border-gray-200">
+                <h3 class="text-lg font-bold text-apple-dark">Tu Bolsa</h3>
+                <button onclick="toggleBag()" aria-label="Cerrar bolsa" class="w-8 h-8 rounded-full bg-apple-light hover:bg-gray-200 flex items-center justify-center text-apple-dark font-semibold">
+                    &times;
+                </button>
+            </div>
+
+            <div id="bag-items" class="flex-1 overflow-y-auto py-4 space-y-4">
+                <p class="text-sm text-apple-gray text-center py-12">Tu bolsa está vacía.</p>
+            </div>
+
+            <div class="pt-4 border-t border-gray-200 space-y-4">
+                <div class="flex items-center justify-between text-base font-bold text-apple-dark">
+                    <span>Total</span>
+                    <span id="bag-total">$0</span>
+                </div>
+                <button onclick="checkoutDemo()" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm py-3 rounded-full transition-colors">
+                    Finalizar pedido
                 </button>
             </div>
         </div>
     </div>
 
     <!-- =====================================================================
-         DRAWER LATERAL DESLIZABLE: BOLSA DE COMPRAS INTERACTIVA
-    ====================================================================== -->
-    <div id="bag-overlay" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm transition-opacity duration-300" onclick="toggleBag()"></div>
-    
-    <aside id="bag-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col" aria-label="Bolsa de compras">
-        <!-- Header Drawer -->
-        <div class="px-6 py-5 border-b border-gray-200 flex items-center justify-between">
-            <div>
-                <h3 class="text-xl font-bold text-apple-dark">Tu Bolsa</h3>
-                <p id="bag-subtitle" class="text-xs text-apple-gray">Envío gratuito en todos los pedidos.</p>
-            </div>
-            <button onclick="toggleBag()" aria-label="Cerrar bolsa" class="w-8 h-8 rounded-full bg-apple-light hover:bg-gray-200 text-apple-dark flex items-center justify-center transition-colors">
-                ✕
-            </button>
-        </div>
-
-        <!-- Lista de Productos -->
-        <div id="bag-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-            <!-- Renderizado dinámicamente por JS -->
-        </div>
-
-        <!-- Resumen y Checkout -->
-        <div id="bag-footer" class="p-6 bg-apple-light border-t border-gray-200 hidden">
-            <div class="space-y-2 text-sm mb-5">
-                <div class="flex justify-between text-apple-gray">
-                    <span>Envío estándar</span>
-                    <span class="text-apple-dark font-medium">Gratis</span>
-                </div>
-                <div class="flex justify-between text-lg font-bold text-apple-dark pt-2 border-t border-gray-300/60">
-                    <span>Total</span>
-                    <span id="bag-total">$0.00</span>
-                </div>
-            </div>
-            <button onclick="checkoutBag()" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm py-3.5 rounded-full transition-all shadow-sm">
-                Finalizar pedido
-            </button>
-        </div>
-    </aside>
-
-    <!-- Notificación Toast Flotante -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-apple-dark/95 backdrop-blur-md text-white text-xs sm:text-sm px-6 py-3.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2.5">
-        <span class="w-2 h-2 rounded-full bg-apple-green"></span>
-        <span id="toast-msg">Producto añadido a la bolsa.</span>
-    </div>
-
-    <!-- =====================================================================
-         JAVASCRIPT MODULAR PARA INTERACTIVIDAD COMPLETA
+10. JAVASCRIPT INTERACTIVO (ANIMACIONES, ACABADOS, COMPARATIVA, BOLSA)
     ====================================================================== -->
     <script>
-        /* -------------------------------------------------------------------
-           1. DATOS DE PRODUCTOS PARA HERO, COMPARATIVA Y CONFIGURADOR
-        ------------------------------------------------------------------- */
-        const HERO_FINISHES = {
+        // 1. Menú móvil
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 2. Animación reveal al hacer scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // 3. Selector de acabados de titanio en Hero iPhone 16 Pro
+        const heroFinishes = {
             desert: {
                 label: 'Titanio Desierto',
-                hex: '#bfa486',
-                bgClass: 'bg-[#f4efe9]',
+                dot: '#bfa486',
+                bg: '#f4efe9',
                 img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1600&q=85'
             },
             natural: {
                 label: 'Titanio Natural',
-                hex: '#c2bcb2',
-                bgClass: 'bg-[#efeee9]',
-                img: 'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&q=85'
+                dot: '#c2bcb2',
+                bg: '#f1f0ee',
+                img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1600&q=85'
             },
             white: {
                 label: 'Titanio Blanco',
-                hex: '#f2f1ed',
-                bgClass: 'bg-[#f7f7f7]',
-                img: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=85'
+                dot: '#d6d4cf',
+                bg: '#f8f8f7',
+                img: 'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1600&q=85'
             },
             black: {
                 label: 'Titanio Negro',
-                hex: '#3c3c3d',
-                bgClass: 'bg-[#e6e6e8]',
-                img: 'https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=1600&q=85'
+                dot: '#3c3c3d',
+                bg: '#ececef',
+                img: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=85'
             }
         };
 
-        let currentHeroFinishKey = 'desert';
+        let currentHeroFinish = 'desert';
 
-        const IPHONE_COMPARE_DB = {
-            '16promax': {
-                id: 'iphone-16-pro-max',
-                name: 'iPhone 16 Pro Max',
-                price: 1199,
-                screen: '6.9" Super Retina XDR ProMotion (120 Hz)',
-                chip: 'Chip A18 Pro con GPU de 6 núcleos',
-                camera: 'Sistema Pro de 48 MP + Teleobjetivo 5x',
-                battery: 'Hasta 33 horas de reproducción de video',
-                material: 'Titanio grado 5 con Ceramic Shield',
-                img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80'
-            },
-            '16pro': {
-                id: 'iphone-16-pro',
-                name: 'iPhone 16 Pro',
-                price: 999,
-                screen: '6.3" Super Retina XDR ProMotion (120 Hz)',
-                chip: 'Chip A18 Pro con GPU de 6 núcleos',
-                camera: 'Sistema Pro de 48 MP + Teleobjetivo 5x',
-                battery: 'Hasta 27 horas de reproducción de video',
-                material: 'Titanio grado 5 con Ceramic Shield',
-                img: 'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=80'
-            },
-            '16': {
-                id: 'iphone-16',
-                name: 'iPhone 16',
-                price: 799,
-                screen: '6.1" Super Retina XDR OLED',
-                chip: 'Chip A18 con GPU de 5 núcleos',
-                camera: 'Sistema avanzado de dos cámaras 48 MP Fusion',
-                battery: 'Hasta 22 horas de reproducción de video',
-                material: 'Aluminio aeroespacial y vidrio tintado en masa',
-                img: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=600&q=80'
-            }
-        };
-
-        let compareSlotsState = ['16promax', '16pro', '16'];
-
-        const CONFIGURATOR_DB = {
-            iphone16pro: {
-                title: 'iPhone 16 Pro',
-                desc: 'Forjado en titanio grado 5 con Control de Cámara dedicado, Apple Intelligence y grabación en 4K Dolby Vision a 120 cps.',
-                img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Pantalla Super Retina XDR de 6.3"', 'Chip A18 Pro ultrarrápido', 'Conector USB-C con velocidad USB 3'],
-                colors: ['Titanio Desierto', 'Titanio Natural', 'Titanio Blanco', 'Titanio Negro'],
-                storages: [
-                    { label: '128 GB', price: 999 },
-                    { label: '256 GB', price: 1099 },
-                    { label: '512 GB', price: 1299 },
-                    { label: '1 TB', price: 1499 }
-                ]
-            },
-            macbookpro: {
-                title: 'MacBook Pro 14" / 16"',
-                desc: 'La laptop profesional definitiva con arquitectura Apple Silicon M4, pantalla Liquid Retina XDR y hasta 24 horas de batería.',
-                img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Pantalla Liquid Retina XDR', 'Tres puertos Thunderbolt 4 / 5', 'Cámara 12MP Center Stage'],
-                colors: ['Negro Espacial', 'Plata'],
-                storages: [
-                    { label: 'M4 • 16GB / 512GB', price: 1599 },
-                    { label: 'M4 Pro • 24GB / 512GB', price: 1999 },
-                    { label: 'M4 Max • 36GB / 1TB', price: 3199 }
-                ]
-            },
-            ipadpro: {
-                title: 'iPad Pro M4',
-                desc: 'El dispositivo más delgado jamás creado por Apple con pantalla Ultra Retina XDR en tándem OLED.',
-                img: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Grosor de solo 5.1 mm', 'Compatible con Apple Pencil Pro', 'Face ID y cámara horizontal'],
-                colors: ['Negro Espacial', 'Plata'],
-                storages: [
-                    { label: '11" • 256 GB', price: 999 },
-                    { label: '11" • 512 GB', price: 1199 },
-                    { label: '13" • 256 GB', price: 1299 },
-                    { label: '13" • 1 TB', price: 1899 }
-                ]
-            },
-            watch10: {
-                title: 'Apple Watch Series 10',
-                desc: 'Pantalla OLED de ángulo amplio hasta un 30% más grande, diseño ultrafino y sensores de profundidad y temperatura del agua.',
-                img: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Carga rápida: 80% en 30 min', 'Notificaciones de apnea del sueño', 'Sumergible hasta 50 metros'],
-                colors: ['Aluminio Negro Azabache', 'Aluminio Oro Rosa', 'Titanio Natural'],
-                storages: [
-                    { label: '42 mm GPS', price: 399 },
-                    { label: '46 mm GPS', price: 429 },
-                    { label: '46 mm GPS + Cellular', price: 529 }
-                ]
-            },
-            airpodspro2: {
-                title: 'AirPods Pro 2',
-                desc: 'Cancelación Activa de Ruido hasta 2 veces superior, Audio Espacial personalizado y funciones clínicas de salud auditiva.',
-                img: 'https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Chip H2 de Apple', 'Estuche MagSafe con altavoz y USB-C', 'Resistentes al polvo y agua IP54'],
-                colors: ['Blanco'],
-                storages: [
-                    { label: 'Estuche MagSafe (USB-C)', price: 249 },
-                    { label: 'Con AppleCare+ (2 años)', price: 278 }
-                ]
-            },
-            visionpro: {
-                title: 'Apple Vision Pro',
-                desc: 'Computación espacial revolucionaria que fusiona contenido digital con tu entorno físico mediante visionOS.',
-                img: 'https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=900&q=80',
-                highlights: ['Pantallas micro-OLED 4K por ojo', 'Chips M2 y R1 dedicados', 'Audio Espacial integrado'],
-                colors: ['Aluminio y Vidrio Laminado'],
-                storages: [
-                    { label: '256 GB', price: 3499 },
-                    { label: '512 GB', price: 3699 },
-                    { label: '1 TB', price: 3899 }
-                ]
-            }
-        };
-
-        let activeConfig = {
-            productKey: null,
-            selectedColor: '',
-            selectedStorageIndex: 0
-        };
-
-        /* -------------------------------------------------------------------
-           2. LÓGICA DEL HERO INTERACTIVO DE IPHONE 16 PRO
-        ------------------------------------------------------------------- */
-        function selectHeroFinish(finishKey) {
-            const data = HERO_FINISHES[finishKey];
+        function selectHeroFinish(key) {
+            const data = heroFinishes[key];
             if (!data) return;
-            currentHeroFinishKey = finishKey;
+            currentHeroFinish = key;
 
-            // Actualizar etiqueta y badge
             document.getElementById('hero-color-label').textContent = data.label;
             document.getElementById('hero-badge-title').textContent = `iPhone 16 Pro • ${data.label}`;
-            document.getElementById('hero-badge-dot').style.backgroundColor = data.hex;
+            document.getElementById('hero-badge-dot').style.backgroundColor = data.dot;
+            document.getElementById('hero-visual-frame').style.backgroundColor = data.bg;
+            document.getElementById('hero-product-img').src = data.img;
 
-            // Actualizar fondo del marco e imagen con transición suave
-            const frame = document.getElementById('hero-visual-frame');
-            frame.className = `relative rounded-3xl overflow-hidden shadow-xl border border-gray-200/80 transition-colors duration-500 ${data.bgClass}`;
-            
-            const imgEl = document.getElementById('hero-product-img');
-            imgEl.style.opacity = '0.4';
-            setTimeout(() => {
-                imgEl.src = data.img;
-                imgEl.style.opacity = '1';
-            }, 180);
-
-            // Actualizar anillo activo de los swatches
-            Object.keys(HERO_FINISHES).forEach(key => {
-                const btn = document.getElementById(`swatch-${key}`);
-                if (key === finishKey) {
-                    btn.classList.add('ring-2', 'ring-apple-blue');
-                    btn.classList.remove('hover:ring-2', 'hover:ring-gray-300');
+            Object.keys(heroFinishes).forEach(k => {
+                const swatch = document.getElementById(`swatch-${k}`);
+                if (!swatch) return;
+                if (k === key) {
+                    swatch.classList.add('ring-2', 'ring-offset-2', 'ring-apple-blue');
                 } else {
-                    btn.classList.remove('ring-2', 'ring-apple-blue');
-                    btn.classList.add('hover:ring-2', 'hover:ring-gray-300');
+                    swatch.classList.remove('ring-2', 'ring-offset-2', 'ring-apple-blue');
                 }
             });
         }
 
         function quickAddHeroToBag() {
-            const finish = HERO_FINISHES[currentHeroFinishKey];
+            const label = heroFinishes[currentHeroFinish].label;
             addToBag({
-                id: `iphone16pro-${currentHeroFinishKey}-128`,
+                id: `iphone16pro-${currentHeroFinish}`,
                 name: 'iPhone 16 Pro',
-                color: finish.label,
+                color: label,
                 storage: '128 GB',
                 price: 999,
-                img: finish.img
+                img: heroFinishes[currentHeroFinish].img
             });
         }
 
-        /* -------------------------------------------------------------------
-           3. LÓGICA DE LA COMPARATIVA INTERACTIVA DE IPHONE
-        ------------------------------------------------------------------- */
-        function renderCompareSlot(slotIndex) {
-            const modelKey = compareSlotsState[slotIndex];
-            const model = IPHONE_COMPARE_DB[modelKey];
-            const container = document.getElementById(`comp-slot-${slotIndex}`);
+        // 4. Comparativa interactiva de iPhone
+        const iphoneModels = {
+            '16promax': {
+                name: 'iPhone 16 Pro Max',
+                price: 1199,
+                screen: '6.9" Super Retina XDR ProMotion',
+                chip: 'Chip A18 Pro',
+                camera: 'Sistema Pro de 48 MP + Teleobjetivo 5x',
+                battery: 'Hasta 33 h de reproducción de video'
+            },
+            '16pro': {
+                name: 'iPhone 16 Pro',
+                price: 999,
+                screen: '6.3" Super Retina XDR ProMotion',
+                chip: 'Chip A18 Pro',
+                camera: 'Sistema Pro de 48 MP + Teleobjetivo 5x',
+                battery: 'Hasta 27 h de reproducción de video'
+            },
+            '16': {
+                name: 'iPhone 16',
+                price: 799,
+                screen: '6.1" Super Retina XDR',
+                chip: 'Chip A18',
+                camera: 'Cámara Fusion de 48 MP + Ultra gran angular',
+                battery: 'Hasta 22 h de reproducción de video'
+            }
+        };
 
-            container.innerHTML = `
-                <div class="rounded-2xl overflow-hidden h-40 bg-apple-light border border-gray-100">
-                    <img src="${model.img}" alt="${model.name}" class="w-full h-full object-cover">
-                </div>
-                <div class="pt-1">
-                    <p class="text-2xl font-bold text-apple-dark">Desde $${model.price}</p>
-                    <p class="text-xs text-apple-gray">o $${(model.price / 24).toFixed(2)}/mes durante 24 meses</p>
-                </div>
-                <div class="space-y-3 text-xs sm:text-sm border-t border-gray-100 pt-4">
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-apple-gray font-semibold">Pantalla</span>
-                        <span class="text-apple-dark font-medium">${model.screen}</span>
+        let compareSlots = ['16promax', '16pro', '16'];
+        let highlightedCol = 0;
+
+        function renderCompareGrid() {
+            const grid = document.getElementById('compare-grid');
+            grid.innerHTML = compareSlots.map((modelKey, idx) => {
+                const m = iphoneModels[modelKey];
+                const isHighlighted = idx === highlightedCol;
+                return `
+                    <div class="bg-white rounded-3xl p-7 ${isHighlighted ? 'border-2 border-apple-blue shadow-md' : 'border border-gray-200/80'} transition-all flex flex-col justify-between" data-col="${idx}">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <select onchange="updateCompareSlot(${idx}, this.value)" aria-label="Seleccionar modelo columna ${idx + 1}" class="text-lg font-bold text-apple-dark bg-transparent border-b border-gray-300 pb-1 focus:outline-none focus:border-apple-blue cursor-pointer">
+                                    <option value="16promax" ${modelKey === '16promax' ? 'selected' : ''}>iPhone 16 Pro Max</option>
+                                    <option value="16pro" ${modelKey === '16pro' ? 'selected' : ''}>iPhone 16 Pro</option>
+                                    <option value="16" ${modelKey === '16' ? 'selected' : ''}>iPhone 16</option>
+                                </select>
+                            </div>
+                            <p class="text-2xl font-bold text-apple-dark mb-6">Desde $${m.price.toLocaleString()}</p>
+
+                            <dl class="space-y-4 text-xs sm:text-sm border-t border-gray-100 pt-4">
+                                <div>
+                                    <dt class="text-apple-gray text-xs">Pantalla</dt>
+                                    <dd class="font-medium text-apple-dark">${m.screen}</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-apple-gray text-xs">Procesador</dt>
+                                    <dd class="font-medium text-apple-dark">${m.chip}</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-apple-gray text-xs">Cámara</dt>
+                                    <dd class="font-medium text-apple-dark">${m.camera}</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-apple-gray text-xs">Batería</dt>
+                                    <dd class="font-medium text-apple-dark">${m.battery}</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <button onclick="addToBag({ id: '${modelKey}-base', name: '${m.name}', color: 'Estándar', storage: 'Base', price: ${m.price}, img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80' })" class="mt-7 w-full bg-apple-blue hover:bg-apple-blueHover text-white text-xs sm:text-sm font-medium py-2.5 rounded-full transition-colors">
+                            Agregar a la bolsa
+                        </button>
                     </div>
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-apple-gray font-semibold">Procesador</span>
-                        <span class="text-apple-dark font-medium">${model.chip}</span>
-                    </div>
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-apple-gray font-semibold">Sistema de Cámaras</span>
-                        <span class="text-apple-dark font-medium">${model.camera}</span>
-                    </div>
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-apple-gray font-semibold">Batería</span>
-                        <span class="text-apple-dark font-medium">${model.battery}</span>
-                    </div>
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-apple-gray font-semibold">Diseño</span>
-                        <span class="text-apple-dark font-medium">${model.material}</span>
-                    </div>
-                </div>
-            `;
+                `;
+            }).join('');
         }
 
-        function updateCompareSlot(slotIndex, newModelKey) {
-            compareSlotsState[slotIndex] = newModelKey;
-            renderCompareSlot(slotIndex);
+        function updateCompareSlot(colIndex, newModelKey) {
+            compareSlots[colIndex] = newModelKey;
+            renderCompareGrid();
         }
 
         function highlightCompareColumn(colIndex) {
-            const cols = document.querySelectorAll('#compare-grid > div');
-            cols.forEach((col, idx) => {
-                const tab = document.getElementById(`tab-comp-${idx}`);
-                if (idx === colIndex) {
-                    col.classList.add('border-2', 'border-apple-blue', 'shadow-md');
-                    col.classList.remove('border', 'border-gray-200/90', 'shadow-sm');
-                    tab.classList.add('bg-white', 'text-apple-dark', 'shadow-sm');
-                    tab.classList.remove('text-apple-gray');
+            highlightedCol = colIndex;
+            [0, 1, 2].forEach(i => {
+                const tab = document.getElementById(`tab-comp-${i}`);
+                if (i === colIndex) {
+                    tab.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white text-apple-dark shadow-sm transition-all';
                 } else {
-                    col.classList.remove('border-2', 'border-apple-blue', 'shadow-md');
-                    col.classList.add('border', 'border-gray-200/90', 'shadow-sm');
-                    tab.classList.remove('bg-white', 'text-apple-dark', 'shadow-sm');
-                    tab.classList.add('text-apple-gray');
+                    tab.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-apple-gray hover:text-apple-dark transition-all';
                 }
             });
+            renderCompareGrid();
         }
 
-        function addCompareSlotToBag(slotIndex) {
-            const modelKey = compareSlotsState[slotIndex];
-            const model = IPHONE_COMPARE_DB[modelKey];
-            addToBag({
-                id: `${model.id}-base`,
-                name: model.name,
-                color: 'Acabado Estándar',
-                storage: '128 GB',
-                price: model.price,
-                img: model.img
-            });
-        }
+        renderCompareGrid();
 
-        /* -------------------------------------------------------------------
-           4. LÓGICA DEL MODAL CONFIGURADOR DE PRODUCTOS
-        ------------------------------------------------------------------- */
-        function openConfigurator(productKey) {
-            const product = CONFIGURATOR_DB[productKey];
-            if (!product) return;
+        // 5. Configurador de productos
+        const catalogConfigs = {
+            iphone16pro: {
+                tag: 'iPhone',
+                title: 'Configurar iPhone 16 Pro',
+                colors: ['Titanio Desierto', 'Titanio Natural', 'Titanio Blanco', 'Titanio Negro'],
+                storages: [
+                    { label: '128 GB', diff: 0 },
+                    { label: '256 GB', diff: 100 },
+                    { label: '512 GB', diff: 300 },
+                    { label: '1 TB', diff: 500 }
+                ],
+                basePrice: 999,
+                img: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80'
+            },
+            macbookpro: {
+                tag: 'Mac',
+                title: 'Configurar MacBook Pro 14"',
+                colors: ['Negro Espacial', 'Plata'],
+                storages: [
+                    { label: 'M4 • 16GB / 512GB', diff: 0 },
+                    { label: 'M4 Pro • 24GB / 512GB', diff: 400 },
+                    { label: 'M4 Pro • 24GB / 1TB', diff: 600 },
+                    { label: 'M4 Max • 36GB / 1TB', diff: 1600 }
+                ],
+                basePrice: 1599,
+                img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80'
+            },
+            ipadpro: {
+                tag: 'iPad',
+                title: 'Configurar iPad Pro 11" M4',
+                colors: ['Negro Espacial', 'Plata'],
+                storages: [
+                    { label: '256 GB Wi-Fi', diff: 0 },
+                    { label: '512 GB Wi-Fi', diff: 200 },
+                    { label: '1 TB Wi-Fi', diff: 600 },
+                    { label: '2 TB Wi-Fi', diff: 1000 }
+                ],
+                basePrice: 999,
+                img: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80'
+            },
+            watch10: {
+                tag: 'Apple Watch',
+                title: 'Configurar Apple Watch Series 10',
+                colors: ['Negro Azabache', 'Oro Rosa', 'Plata'],
+                storages: [
+                    { label: '42 mm GPS', diff: 0 },
+                    { label: '46 mm GPS', diff: 30 },
+                    { label: '42 mm GPS + Cellular', diff: 100 },
+                    { label: '46 mm GPS + Cellular', diff: 130 }
+                ],
+                basePrice: 399,
+                img: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80'
+            },
+            airpodspro2: {
+                tag: 'AirPods',
+                title: 'AirPods Pro 2 (USB-C)',
+                colors: ['Blanco'],
+                storages: [
+                    { label: 'Estuche MagSafe USB-C', diff: 0 },
+                    { label: 'Con grabado gratuito', diff: 0 }
+                ],
+                basePrice: 249,
+                img: 'https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=600&q=80'
+            },
+            visionpro: {
+                tag: 'Vision',
+                title: 'Configurar Apple Vision Pro',
+                colors: ['Aluminio y Vidrio'],
+                storages: [
+                    { label: '256 GB', diff: 0 },
+                    { label: '512 GB', diff: 200 },
+                    { label: '1 TB', diff: 400 }
+                ],
+                basePrice: 3499,
+                img: 'https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=600&q=80'
+            }
+        };
 
-            activeConfig.productKey = productKey;
-            activeConfig.selectedColor = product.colors[0];
-            activeConfig.selectedStorageIndex = 0;
+        let activeCfgKey = 'iphone16pro';
+        let selectedCfgColor = '';
+        let selectedCfgStorageIdx = 0;
 
-            document.getElementById('cfg-title').textContent = product.title;
-            document.getElementById('cfg-desc').textContent = product.desc;
-            document.getElementById('cfg-img').src = product.img;
+        function openConfigurator(key) {
+            const cfg = catalogConfigs[key];
+            if (!cfg) return;
+            activeCfgKey = key;
+            selectedCfgColor = cfg.colors[0];
+            selectedCfgStorageIdx = 0;
 
-            // Destacados
-            const highlightsEl = document.getElementById('cfg-highlights');
-            highlightsEl.innerHTML = product.highlights.map(h => `<li class="flex items-center gap-2"><span class="text-apple-blue">✓</span> ${h}</li>`).join('');
+            document.getElementById('cfg-tag').textContent = cfg.tag;
+            document.getElementById('cfg-title').textContent = cfg.title;
 
-            renderConfiguratorOptions();
+            renderCfgOptions();
 
             const modal = document.getElementById('config-modal');
-            const card = document.getElementById('config-card');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
-
-            requestAnimationFrame(() => {
-                card.classList.remove('scale-95', 'opacity-0');
-                card.classList.add('scale-100', 'opacity-100');
-            });
-        }
-
-        function renderConfiguratorOptions() {
-            const product = CONFIGURATOR_DB[activeConfig.productKey];
-
-            // Colores
-            const colorsEl = document.getElementById('cfg-colors');
-            colorsEl.innerHTML = product.colors.map(color => {
-                const isSelected = color === activeConfig.selectedColor;
-                return `
-                    <button type="button" onclick="selectConfigColor('${color}')" class="px-3.5 py-2.5 rounded-xl text-xs font-medium text-left border transition-all ${isSelected ? 'border-apple-blue bg-blue-50/50 text-apple-dark ring-1 ring-apple-blue' : 'border-gray-200 hover:border-gray-300 text-apple-dark'}">
-                        ${color}
-                    </button>
-                `;
-            }).join('');
-
-            // Capacidades
-            const storagesEl = document.getElementById('cfg-storages');
-            storagesEl.innerHTML = product.storages.map((st, idx) => {
-                const isSelected = idx === activeConfig.selectedStorageIndex;
-                return `
-                    <button type="button" onclick="selectConfigStorage(${idx})" class="p-3 rounded-xl text-left border transition-all ${isSelected ? 'border-apple-blue bg-blue-50/50 ring-1 ring-apple-blue' : 'border-gray-200 hover:border-gray-300'}">
-                        <span class="block text-xs font-bold text-apple-dark">${st.label}</span>
-                        <span class="block text-[11px] text-apple-gray mt-0.5">$${st.price.toLocaleString()}</span>
-                    </button>
-                `;
-            }).join('');
-
-            // Actualizar precio
-            const currentPrice = product.storages[activeConfig.selectedStorageIndex].price;
-            document.getElementById('cfg-price').textContent = `$${currentPrice.toLocaleString()}`;
-        }
-
-        function selectConfigColor(color) {
-            activeConfig.selectedColor = color;
-            renderConfiguratorOptions();
-        }
-
-        function selectConfigStorage(index) {
-            activeConfig.selectedStorageIndex = index;
-            renderConfiguratorOptions();
         }
 
         function closeConfigurator() {
             const modal = document.getElementById('config-modal');
-            const card = document.getElementById('config-card');
-            card.classList.remove('scale-100', 'opacity-100');
-            card.classList.add('scale-95', 'opacity-0');
-            setTimeout(() => {
-                modal.classList.add('hidden');
-                modal.classList.remove('flex');
-            }, 220);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
         }
 
-        function confirmConfiguredProduct() {
-            const product = CONFIGURATOR_DB[activeConfig.productKey];
-            const storageObj = product.storages[activeConfig.selectedStorageIndex];
-            addToBag({
-                id: `${activeConfig.productKey}-${activeConfig.selectedColor}-${storageObj.label}`,
-                name: product.title,
-                color: activeConfig.selectedColor,
-                storage: storageObj.label,
-                price: storageObj.price,
-                img: product.img
-            });
-            closeConfigurator();
+        function renderCfgOptions() {
+            const cfg = catalogConfigs[activeCfgKey];
+            const colorsDiv = document.getElementById('cfg-colors');
+            const storagesDiv = document.getElementById('cfg-storages');
+
+            colorsDiv.innerHTML = cfg.colors.map(c => `
+                <button type="button" onclick="pickCfgColor('${c}')" class="px-4 py-2 rounded-xl text-xs font-medium border transition-all ${selectedCfgColor === c ? 'border-apple-blue bg-apple-blue/10 text-apple-blue' : 'border-gray-200 text-apple-dark hover:border-gray-400'}">
+                    ${c}
+                </button>
+            `).join('');
+
+            storagesDiv.innerHTML = cfg.storages.map((s, idx) => `
+                <button type="button" onclick="pickCfgStorage(${idx})" class="p-3 rounded-xl text-left text-xs border transition-all ${selectedCfgStorageIdx === idx ? 'border-apple-blue bg-apple-blue/10 text-apple-dark font-semibold' : 'border-gray-200 text-apple-dark hover:border-gray-400'}">
+                    <div>${s.label}</div>
+                    <div class="text-[11px] text-apple-gray mt-0.5">${s.diff === 0 ? 'Incluido' : `+$${s.diff}`}</div>
+                </button>
+            `).join('');
+
+            const finalPrice = cfg.basePrice + cfg.storages[selectedCfgStorageIdx].diff;
+            document.getElementById('cfg-price').textContent = `$${finalPrice.toLocaleString()}`;
+
+            document.getElementById('cfg-add-btn').onclick = () => {
+                addToBag({
+                    id: `${activeCfgKey}-${selectedCfgColor}-${selectedCfgStorageIdx}`,
+                    name: cfg.title.replace('Configurar ', ''),
+                    color: selectedCfgColor,
+                    storage: cfg.storages[selectedCfgStorageIdx].label,
+                    price: finalPrice,
+                    img: cfg.img
+                });
+                closeConfigurator();
+                toggleBag(true);
+            };
         }
 
-        /* -------------------------------------------------------------------
-           5. LÓGICA DE LA BOLSA DE COMPRAS (CARRITO INTERACTIVO)
-        ------------------------------------------------------------------- */
-        let shoppingBag = [];
+        function pickCfgColor(c) {
+            selectedCfgColor = c;
+            renderCfgOptions();
+        }
+
+        function pickCfgStorage(idx) {
+            selectedCfgStorageIdx = idx;
+            renderCfgOptions();
+        }
+
+        // 6. Bolsa de compras
+        let bag = [];
 
         function addToBag(item) {
-            const existingIndex = shoppingBag.findIndex(i => i.id === item.id);
-            if (existingIndex > -1) {
-                shoppingBag[existingIndex].qty += 1;
+            const existing = bag.find(i => i.id === item.id);
+            if (existing) {
+                existing.qty += 1;
             } else {
-                shoppingBag.push({ ...item, qty: 1 });
+                bag.push({ ...item, qty: 1 });
             }
             updateBagUI();
-            showToast(`Añadido a tu bolsa: ${item.name}`);
         }
 
-        function updateItemQty(index, delta) {
-            shoppingBag[index].qty += delta;
-            if (shoppingBag[index].qty <= 0) {
-                shoppingBag.splice(index, 1);
-            }
+        function removeFromBag(id) {
+            bag = bag.filter(i => i.id !== id);
             updateBagUI();
         }
 
         function updateBagUI() {
             const badge = document.getElementById('bag-badge');
-            const container = document.getElementById('bag-items-container');
-            const footer = document.getElementById('bag-footer');
+            const itemsContainer = document.getElementById('bag-items');
             const totalEl = document.getElementById('bag-total');
 
-            const totalItems = shoppingBag.reduce((sum, item) => sum + item.qty, 0);
-            const subtotal = shoppingBag.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const totalQty = bag.reduce((acc, item) => acc + item.qty, 0);
+            const totalPrice = bag.reduce((acc, item) => acc + item.price * item.qty, 0);
 
-            if (totalItems > 0) {
-                badge.textContent = totalItems;
+            if (totalQty > 0) {
+                badge.textContent = totalQty;
                 badge.classList.remove('hidden');
                 badge.classList.add('flex');
-                footer.classList.remove('hidden');
             } else {
                 badge.classList.add('hidden');
                 badge.classList.remove('flex');
-                footer.classList.add('hidden');
             }
 
-            if (shoppingBag.length === 0) {
-                container.innerHTML = `
-                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
-                        <div class="w-16 h-16 rounded-full bg-apple-light flex items-center justify-center text-apple-gray mb-4">
-                            <svg class="w-7 h-7 stroke-current" fill="none" stroke-width="1.6" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 12H5L6 7z"></path>
-                                <path stroke-linecap="round" d="M9 7V5a3 3 0 016 0v2"></path>
-                            </svg>
-                        </div>
-                        <h4 class="text-lg font-semibold text-apple-dark mb-1">Tu bolsa está vacía</h4>
-                        <p class="text-xs text-apple-gray max-w-xs mb-6">Explora los últimos lanzamientos de iPhone, Mac, iPad y servicios Apple para agregarlos aquí.</p>
-                        <button onclick="toggleBag()" class="bg-apple-blue hover:bg-apple-blueHover text-white text-xs font-medium px-5 py-2.5 rounded-full transition-colors">
-                            Seguir explorando
-                        </button>
-                    </div>
-                `;
-            } else {
-                container.innerHTML = shoppingBag.map((item, idx) => `
-                    <div class="flex gap-4 bg-apple-surface p-3.5 rounded-2xl border border-gray-200/70">
-                        <img src="${item.img}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover bg-white shrink-0 border border-gray-100">
-                        <div class="flex-1 min-w-0">
-                            <div class="flex justify-between items-start gap-2">
-                                <h4 class="text-sm font-bold text-apple-dark truncate">${item.name}</h4>
-                                <span class="text-sm font-semibold text-apple-dark">$${(item.price * item.qty).toLocaleString('en-US', { minimumFractionDigits: item.price % 1 !== 0 ? 2 : 0 })}</span>
-                            </div>
-                            <p class="text-xs text-apple-gray truncate">${item.color} • ${item.storage}</p>
-                            <div class="flex items-center gap-3 mt-2.5">
-                                <div class="inline-flex items-center border border-gray-300 rounded-full bg-white">
-                                    <button onclick="updateItemQty(${idx}, -1)" aria-label="Disminuir cantidad" class="w-6 h-6 text-xs font-bold text-apple-dark hover:bg-gray-100 rounded-l-full">−</button>
-                                    <span class="px-2.5 text-xs font-semibold text-apple-dark">${item.qty}</span>
-                                    <button onclick="updateItemQty(${idx}, 1)" aria-label="Aumentar cantidad" class="w-6 h-6 text-xs font-bold text-apple-dark hover:bg-gray-100 rounded-r-full">+</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `).join('');
+            totalEl.textContent = `$${totalPrice.toLocaleString()}`;
+
+            if (bag.length === 0) {
+                itemsContainer.innerHTML = '<p class="text-sm text-apple-gray text-center py-12">Tu bolsa está vacía.</p>';
+                return;
             }
 
-            totalEl.textContent = `$${subtotal.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+            itemsContainer.innerHTML = bag.map(item => `
+                <div class="flex items-center gap-4 bg-apple-surface p-3.5 rounded-2xl border border-gray-200/70">
+                    <img src="${item.img}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover shrink-0 bg-gray-100">
+                    <div class="flex-1 min-w-0">
+                        <p class="text-sm font-semibold text-apple-dark truncate">${item.name}</p>
+                        <p class="text-xs text-apple-gray">${item.color} • ${item.storage}</p>
+                        <p class="text-xs font-medium text-apple-dark mt-1">$${(item.price * item.qty).toLocaleString()} (x${item.qty})</p>
+                    </div>
+                    <button onclick="removeFromBag('${item.id}')" class="text-xs text-red-600 hover:underline font-medium">Quitar</button>
+                </div>
+            `).join('');
         }
 
-        function toggleBag() {
-            const overlay = document.getElementById('bag-overlay');
+        function toggleBag(forceOpen = false) {
             const drawer = document.getElementById('bag-drawer');
-            const isOpen = !drawer.classList.contains('translate-x-full');
-
-            if (isOpen) {
-                drawer.classList.add('translate-x-full');
-                overlay.classList.add('hidden');
-            } else {
-                overlay.classList.remove('hidden');
-                drawer.classList.remove('translate-x-full');
+            if (forceOpen === true) {
+                drawer.classList.remove('hidden');
+                drawer.classList.add('flex');
+                return;
             }
+            drawer.classList.toggle('hidden');
+            drawer.classList.toggle('flex');
         }
 
-        function checkoutBag() {
-            shoppingBag = [];
+        function checkoutDemo() {
+            if (bag.length === 0) return;
+            alert('¡Pedido registrado en modo demostración! Gracias por probar la tienda.');
+            bag = [];
             updateBagUI();
-            toggleBag();
-            showToast('¡Pedido confirmado! Recibirás los detalles de envío por correo.');
+            toggleBag(false);
         }
-
-        /* -------------------------------------------------------------------
-           6. UTILIDADES: TOAST, MENÚ MÓVIL Y ANIMACIONES SCROLL
-        ------------------------------------------------------------------- */
-        let toastTimeout;
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            const toastMsg = document.getElementById('toast-msg');
-            toastMsg.textContent = message;
-
-            toast.classList.remove('opacity-0', 'translate-y-2');
-            toast.classList.add('opacity-100', 'translate-y-0');
-
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.remove('opacity-100', 'translate-y-0');
-                toast.classList.add('opacity-0', 'translate-y-2');
-            }, 3200);
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            // Inicializar columnas de comparativa y bolsa
-            renderCompareSlot(0);
-            renderCompareSlot(1);
-            renderCompareSlot(2);
-            updateBagUI();
-
-            // Menú móvil
-            const mobileBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-            document.querySelectorAll('.mobile-link').forEach(link => {
-                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-            });
-
-            // IntersectionObserver para revelado fluido
-            const reveals = document.querySelectorAll('.reveal');
-            const observer = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
-
-            reveals.forEach(el => observer.observe(el));
-
-            // Cerrar configurador al hacer clic en el fondo
-            document.getElementById('config-modal').addEventListener('click', (e) => {
-                if (e.target.id === 'config-modal') closeConfigurator();
-            });
-
-            // Tecla Escape para cerrar modales/drawers
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') {
-                    closeConfigurator();
-                    const drawer = document.getElementById('bag-drawer');
-                    if (!drawer.classList.contains('translate-x-full')) toggleBag();
-                }
-            });
-        });
     </script>
 </body>
 </html>
